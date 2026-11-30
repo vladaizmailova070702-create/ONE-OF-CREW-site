@@ -1,5 +1,21 @@
 # Как обновить сайт oneofstudio.ru
 
+## «Эклипс» и один адрес студии — 30.11.2026
+
+Из `deploy/` загрузить `index.html`, `home.css`, `sitemap.xml`,
+`choreo.html`, `choreo-junior.html`, `hip-hop.html`, `kpop.html`,
+`lady-style.html`, `lady-style-masterclass-18-october.html`, `olga-shah.html`,
+`privacy.html`, `vladislava-izmailova.html` и новые изображения из
+`assets/web/recruitment-posters/` с суффиксом `-20261130.webp`.
+Проверить наличие `assets/web/contemporary.webp` на хостинге, его копия
+есть в `deploy/`. Загрузка `choreo-junior.html` заменяет старое объявление
+переадресацией на актуальные направления.
+
+Точечно очистить CDN для изменённых путей и `/`. Проверить главное меню,
+карточку `/#eclipse`, расписание, единственную карту на Комсомольской, 78,
+новые афиши и переход со старой страницы. Предыдущие инструкции ниже
+описывают исторические версии сайта.
+
 ## Новая главная на всю ширину — 11.11.2026
 
 В `deploy/` подготовлены `home.css`, `choreo.html` и `index.html`. Главная
