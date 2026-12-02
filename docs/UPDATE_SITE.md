@@ -1,5 +1,13 @@
 # Как обновить сайт oneofstudio.ru
 
+## Статьи направлений и тренеров — 02.12.2026
+
+Обновить в корне бакета `index.html`, `kpop.html`, `lady-style.html`,
+`olga-shah.html`, `vladislava-izmailova.html` и `sitemap.xml`. Добавить
+`eclipse.html`. Статья использует уже опубликованные стили и фото
+`assets/web/contemporary.webp`. Ссылка на статью есть в карточке
+«Эклипса» на главной.
+
 ## Три направления — 02.12.2026
 
 Использовать актуальные HTML, `sitemap.xml` и афиши с суффиксом
